@@ -5,9 +5,9 @@ KateCademy 官網｜全站設計變數總控台（清爽蘇打無黑框版）
 
 :root {
 /* 1. 背景與文字色 */
---bg-cream: #f7f5ee;       / 溫暖米白底色 /
+--bg-cream: #f7f5ee;       /* 溫暖米白底色 */
 --bg-white: #ffffff;
---text-main: #333333;      / 深灰炭黑，比純黑柔和 */
+--text-main: #333333;      /* 深灰炭黑，比純黑柔和 */
 --text-muted: #767676;
 --border-light: #e6e2d5;
 
